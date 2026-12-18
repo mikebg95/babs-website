@@ -1,8 +1,9 @@
-# Denice van der Linden · Trouwambtenaar (BABS)
+# babsmevrouw · Denice van der Linden, trouwambtenaar (BABS)
 
-Website voor Denice, buitengewoon ambtenaar van de burgerlijke stand. Zelfde opbouw en animaties als
+Website voor babsmevrouw (www.babsmevrouw.nl), het bedrijf van Denice van der Linden, buitengewoon ambtenaar van de burgerlijke stand. Zelfde opbouw en animaties als
 La Bocca Felice (één `index.html`, pagina's via `#hash`), maar in een eigen trouwkaart-stijl:
-Cormorant Garamond + Jost, ivoor / olijfgroen / champagnegoud, en het DvdL-ringenlogo.
+Cormorant Garamond + Jost, ivoor / olijfgroen / champagnegoud, en het babsmevrouw-logo: twee ringen met *b* en *m*, de naam rechts ernaast.
+Slogan: "Jullie jawoord in goede handen".
 
 Open `index.html` in een browser, of serveer de map (`python3 -m http.server`).
 
@@ -15,6 +16,8 @@ Home (video) · Ceremonie · Tarieven · Ervaringen · Over mij · Contact
 - **Ervaringen: de reviews zijn voorbeelden en moeten vervangen worden door echte**
 - Instagram / Pinterest-links in de footer
 - Het contactformulier verstuurt nog niets (demo)
+- Over mij: de alinea over de naam babsmevrouw is voorbeeldtekst; Denice vertelt hier haar eigen verhaal
+- Domein www.babsmevrouw.nl koppelen (en dan og:url/og:image in index.html aanpassen)
 - Foto's en video: nu stockbeelden van Pexels, worden vervangen door eigen beeld van Denice
 
 ## Beeld
