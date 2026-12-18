@@ -23,7 +23,7 @@ telefoons, zodat het onderwerp op elk scherm in beeld blijft.
 
 | Bestand | Gebruikt voor | Pexels |
 |---|---|---|
-| `frontpage-hero.mp4`, `-tall.mp4` | Homevideo | video 8503568 (Anastasia Shuraeva) |
+| `frontpage-hero.mp4`, `-tall.mp4` | Homevideo | video 10888027 |
 | `menu.jpg` | Uitschuifmenu | foto 38611229 |
 | `ceremonie.jpg` | Ceremonie | foto 15283297 |
 | `tarieven-background.jpg` | Tarieven | foto 27650304 |
