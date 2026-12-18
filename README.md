@@ -11,10 +11,8 @@ Open `index.html` in een browser, of serveer de map (`python3 -m http.server`).
 Home (video) · Ceremonie · Tarieven · Ervaringen · Over mij · Contact
 
 ## Nog in te vullen (nu voorbeeldtekst)
-- Telefoonnummer, e-mailadres, werkgebied
 - Prijzen en pakketten op Tarieven
 - **Ervaringen: de reviews zijn voorbeelden en moeten vervangen worden door echte**
-- Instagram / Pinterest-links in de footer
 - Het contactformulier verstuurt nog niets (demo)
 - Over mij: de alinea over de naam babsmevrouw is voorbeeldtekst; Denice vertelt hier haar eigen verhaal
 - Domein www.babsmevrouw.nl koppelen (en dan og:url/og:image in index.html aanpassen)
