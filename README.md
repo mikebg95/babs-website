@@ -28,10 +28,10 @@ telefoons, zodat het onderwerp op elk scherm in beeld blijft.
 |---|---|---|
 | `frontpage-hero.mp4`, `-tall.mp4` | Homevideo | video 10888027 |
 | `menu.jpg` | Uitschuifmenu | foto 38611229 |
-| `ceremonie.jpg` | Ceremonie | foto 15283297 |
+| `ceremonie.jpg` | Ceremonie | foto 17206059 |
 | `tarieven-background.jpg` | Tarieven | foto 27650304 |
 | `ervaringen.jpg` | Ervaringen | foto 8063143 |
-| `about.jpg` | Over mij | foto 34533617 |
+| `about.jpg` | Over mij | foto 1927265 |
 | `contact.jpg` | Contact | foto 30298624 |
 
 Alle beelden vallen onder de gratis [Pexels-licentie](https://www.pexels.com/license/).

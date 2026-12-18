@@ -7,10 +7,10 @@
     frontpage-hero.mp4 / -tall.mp4        hero video (loops), 1920x1080 and 720x1280
     hero-poster.jpg / -tall.jpg           first frame, shown while the video loads
     menu.jpg / -tall.jpg                  slide-in navigation image (arch in a lavender field)
-    ceremonie.jpg / -tall.jpg             Ceremonie page hero (ceremony under an olive tree)
+    ceremonie.jpg / -tall.jpg             Ceremonie page hero (flower-lined aisle by a lake)
     tarieven-background.jpg / -tall.jpg   Tarieven page background (signing the register)
     ervaringen.jpg / -tall.jpg            Ervaringen page hero (confetti exit)
-    about.jpg / -tall.jpg                 Over mij page hero (officiant leading a ceremony)
+    about.jpg / -tall.jpg                 Over mij page hero (handwritten letter with flowers)
     contact.jpg / -tall.jpg               Contact page background (ceremony arch in a garden)
     share.jpg                             link preview card (WhatsApp, iMessage, socials), 1200x630
   PLACEHOLDERS to replace before going live: phone, e-mail, werkgebied,
@@ -218,6 +218,7 @@ main.fading{opacity:0}
 .story-hero--low{place-items:end center}
 .story-hero--low .story-hero-inner{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 96px)}
 .story-hero--low::after{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.1) 55%,rgba(0,0,0,.72) 100%)}
+.story-hero--dim::after{background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.3) 35%,rgba(0,0,0,.5) 60%,rgba(0,0,0,.8) 100%)}
 
 /* phones and portrait tablets: swap every photo for its 9:16 crop */
 @media (max-aspect-ratio:4/5){
@@ -526,7 +527,7 @@ main.fading{opacity:0}
 
   <!-- OVER MIJ -->
   <section class="page" data-page="over-mij" hidden>
-    <header class="story-hero story-hero--low">
+    <header class="story-hero story-hero--low story-hero--dim">
       <div class="story-hero-bg" style="--img: var(--img-about); --img-t: var(--img-about-t)"></div>
       <div class="story-hero-inner">
         <p class="caps">Aangenaam</p>
